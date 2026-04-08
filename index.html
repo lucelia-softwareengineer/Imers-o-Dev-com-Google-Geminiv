@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- Documento HTML5. -->
+<html lang="pt-br">
+<!-- Idioma principal: português do Brasil. -->
+<head>
+    <!-- Codificação de caracteres. -->
+    <meta charset="UTF-8">
+    <!-- Ajuste de escala para celulares. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Arquivo de estilos. -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Título da aba. -->
+    <title>Olimpíadas</title>
+</head>
+<!-- Conteúdo visível. -->
+<body>
+    <!-- Cabeçalho. -->
+    <header>
+         <!-- Título da página. -->
+         <h1>Atletas do Brasil</h1>
+         <!-- Texto de apoio. -->
+         <p>Aqui você encontrará informações sobre os atletas do Brasil.</p>
+    </header>
+<!-- Conteúdo principal. -->
+<main>
+    <!-- Área de busca. -->
+    <section>
+        <!-- Formulário de pesquisa. -->
+        <form role="search">
+            <!-- Rótulo do campo. -->
+            <label for="campo-pesquisa">Pesquisar:</label>
+            <!-- Campo para digitar o nome do atleta. -->
+            <input type="search" id="campo-pesquisa" name="q" placeholder="Digite o nome do atleta">
+            <!-- Botão que dispara a busca. -->
+            <button type="button" onclick="pesquisar()">Buscar</button>
+        </form>
+    </section>
+    <!-- Área onde os resultados aparecem. -->
+    <section class="resultados-pesquisa">
+        <!-- Resultado renderizado via JavaScript. -->
+        <div id="resultados-pesquisa"></div>
+    </section>
+ </main>
+<!-- Rodapé. -->
+<footer>
+    <!-- Direitos autorais. -->
+    <p>&copy; 2024 Atletas do Brasil. Todos os direitos reservados.</p>
+    <!-- Contato. -->
+    <p>Entre em contato: contato@atletasdobrasil.com.br</p>
+</footer>    
+
+<!-- Base de dados dos atletas. -->
+<script src="dados.js"></script>
+<!-- Lógica de pesquisa e renderização. -->
+<script src="app.js"></script>
+
+</body>
+</html>
